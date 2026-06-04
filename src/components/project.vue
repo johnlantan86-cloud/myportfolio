@@ -17,7 +17,8 @@ const projects = [
   title:'E-Commerce Platform',
   description:'A modern e-commerce website with product listings, shopping cart functionality, responsive layouts, and interactive user experience.',
   image:'https://images.unsplash.com/photo-1556740749-887f6717d7e4',
-  tech:['Vue.js','CSS','JavaScript']
+  tech:['Vue.js','CSS','JavaScript'],
+  demoUrl: 'https://ecourmours.onrender.com'
 }
 
 ]
